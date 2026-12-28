@@ -61,44 +61,6 @@ The following indicators were calculated:
 
 - An 80% training and 20% testing split was used, maintaining the chronological order of the observations. The Random Forest model used a random state of 42.
 
-4. Model Evaluation
-
-The models were evaluated using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE) and R-squared (R²).
-
-Model
-
-MAE
-
-RMSE
-
-R²
-
-Baseline
-
-4.4777
-
-6.5200
-
-0.9835
-
-Linear Regression
-
-11.4699
-
-15.2265
-
-0.9098
-
-Random Forest
-
-42.6961
-
-51.0077
-
--0.0122
-
-The baseline persistence model achieved the best predictive performance on the test dataset. Linear Regression performed better than Random Forest, while Random Forest produced a negative R² score.
-
 5. Tools and Technologies
 
 - Python
