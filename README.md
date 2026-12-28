@@ -25,41 +25,41 @@ The dataset is available in the data folder.
 
 The project follows these main stages:
 
-Historical stock-price data collection and inspection.
+- Historical stock-price data collection and inspection.
 
-Data cleaning and preprocessing.
+- Data cleaning and preprocessing.
 
-Technical indicator calculation.
+- Technical indicator calculation.
 
-Creation of the next-trading-day prediction target.
+- Creation of the next-trading-day prediction target.
 
-Chronological training and testing split.
+- Chronological training and testing split.
 
-Development and evaluation of machine learning models.
+- Development and evaluation of machine learning models.
 
-Comparison of model performance.
+- Comparison of model performance.
 
-Technical Indicators
+- Technical Indicators
 
 The following indicators were calculated:
 
-Moving Average (MA20)
+- Moving Average (MA20)
 
-Exponential Moving Average (EMA20)
+- Exponential Moving Average (EMA20)
 
-Moving Average (MA50)
+- Moving Average (MA50)
 
-Relative Strength Index (RSI14)
+- Relative Strength Index (RSI14)
 
-Prediction Models
+- Prediction Models
 
-Linear Regression
+- Linear Regression
 
-Random Forest Regressor
+- Random Forest Regressor
 
-Baseline Persistence Model
+- Baseline Persistence Model
 
-An 80% training and 20% testing split was used, maintaining the chronological order of the observations. The Random Forest model used a random state of 42.
+- An 80% training and 20% testing split was used, maintaining the chronological order of the observations. The Random Forest model used a random state of 42.
 
 4. Model Evaluation
 
@@ -99,34 +99,18 @@ Random Forest
 
 The baseline persistence model achieved the best predictive performance on the test dataset. Linear Regression performed better than Random Forest, while Random Forest produced a negative R² score.
 
-6. Tools and Technologies
+5. Tools and Technologies
 
-Python
+- Python
 
-Google Colab
+- Google Colab
 
-Pandas
+- Pandas
 
-NumPy
+- NumPy
 
-Matplotlib
+- Matplotlib
 
-yfinance
+- yfinance
 
-Scikit-learn
-
-7. How to Run the Project
-
-Open the Jupyter notebook located in the notebooks folder.
-
-Open the notebook using Google Colab.
-
-Install the required Python libraries if they are not already available.
-
-Upload or load the historical dataset from the data folder.
-
-Run the notebook cells in sequential order to reproduce the analysis, predictions and visualisations.
-
-8. Project Limitations
-
-The analysis uses historical stock market information and technical indicators. Stock prices are influenced by various factors that are not included in this project, such as economic conditions, company announcements and market sentiment. Therefore, the predictions should not be considered guaranteed future stock prices or investment recommendations.
+- Scikit-learn
